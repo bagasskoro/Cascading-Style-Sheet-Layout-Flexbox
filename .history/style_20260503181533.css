@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: bisque; /* Sesuai Praktikum 3.1 & 3.2 */
+}
+
+.container {
+    width: 80%;
+    margin: 20px auto;
+    border: 3px solid black;
+    padding: 10px;
+}
+/* Langkah B: Navigasi Flexbox */
+.navbar ul {
+    display: flex;                /* Inti dari Pertemuan 4 */
+    justify-content: flex-end;    /* Menggeser menu ke kanan */
+    list-style: none;
+    background-color: #7f7f7f;    /* Warna abu-abu */
+    padding: 10px;
+}
+
+.navbar li a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/* Langkah C: Membuat Dua Kolom (Main Content) */
+.main-content {
+    display: flex;                /* Membuat aside dan article menyamping */
+}
+
+.biodata {
+    flex: 1;                      /* Proporsi kolom kiri */
+    background-color: #a2d2d2;    /* Biru muda sesuai gambar challenge */
+    padding: 20px;
+}
+
+.pengalaman {
+    flex: 2;                      /* Proporsi kolom kanan lebih lebar */
+    padding: 20px;
+    background-color: white;
+}

@@ -1,0 +1,111 @@
+/* Reset & Dasar[cite: 2] */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: bisque; 
+    padding: 20px;
+}
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+    border: 3px solid black;
+    background-color: white;
+}
+
+h1 {
+    padding: 10px;
+}
+
+.banner img {
+    width: 100%;
+    height: 300px; 
+    object-fit: cover; 
+    display: block;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: flex-end; 
+    list-style: none;
+    background-color: #800000;
+    padding: 10px;
+}
+
+.navbar li a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Layout Utama Dua Kolom[cite: 2] */
+.main-content {
+    display: flex; 
+    min-height: 300px;
+}
+
+.biodata {
+    flex: 1; 
+    background-color: #a2d2d2; 
+    padding: 20px;
+}
+
+.biodata img {
+    width: 150px;
+    margin: 15px 0;
+    border: 1px solid white;
+}
+
+/* Mengatur area Pengalaman Kerja agar tidak terlalu lebar */
+.pengalaman {
+    flex: 2; 
+    padding: 20px;
+    background-color: white; /* Latar belakang putih sesuai gambar */
+}
+
+/* Container untuk baris-baris pengalaman kerja */
+.pengalaman-container {
+    max-width: 450px; /* Ini kunci agar tabel flexbox-mu mengecil dan ramping */
+    margin-top: 10px;
+}
+
+/* Mengatur baris agar isinya menyamping */
+.flex-row {
+    display: flex; 
+    border-bottom: 1px solid white; /* Garis pemisah baris */
+}
+
+/* Mengatur kolom agar rapi dan proporsional */
+.flex-col {
+    padding: 6px 10px;
+    font-size: 13px; /* Ukuran font lebih kecil agar ramping */
+}
+
+/* Mengatur lebar spesifik tiap kolom agar sejajar rapi */
+.col-tahun { flex: 0 0 60px; }      /* Kolom tahun kecil saja */
+.col-kerja { flex: 0 0 180px; }     /* Kolom pekerjaan sedang */
+.col-jabatan { flex: 1; }           /* Sisanya untuk jabatan */
+
+.header-bg {
+    background-color: #8dbdbd; /* Warna header abu-abu kebiruan */
+    font-weight: bold;
+}
+
+.data-bg {
+    background-color: #a2d2d2; /* Warna data biru muda */
+}
+
+.footer {
+    background-color: #808080;
+    color: black;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+}

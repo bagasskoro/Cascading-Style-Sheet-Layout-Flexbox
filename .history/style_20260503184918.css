@@ -1,0 +1,97 @@
+/* Reset Dasar[cite: 2] */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: bisque; /* Sesuai Praktikum 3.2[cite: 2] */
+    padding: 20px;
+}
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+    border: 3px solid black;
+    background-color: white;
+}
+
+h1 {
+    padding: 10px;
+    background-color: white;
+}
+
+/* Banner agar Full[cite: 2] */
+.banner img {
+    width: 100%;
+    height: 300px; /* Atur tinggi agar proporsional */
+    object-fit: cover; /* Agar gambar tidak gepeng[cite: 2] */
+    display: block;
+}
+
+/* Navigasi Flexbox ke Kanan[cite: 2] */
+.navbar ul {
+    display: flex;
+    justify-content: flex-end; /* Hint a: menu ke kanan[cite: 2] */
+    list-style: none;
+    background-color: #800000; /* Warna merah gelap sesuai gambar[cite: 2] */
+    padding: 10px;
+}
+
+.navbar li a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Layout Dua Kolom Flexbox[cite: 2] */
+.main-content {
+    display: flex; /* Hint b: membagi dua kolom[cite: 2] */
+    min-height: 300px;
+}
+
+.biodata {
+    flex: 1; /* Proporsi kolom kiri[cite: 2] */
+    background-color: #a2d2d2; /* Warna biru muda sesuai gambar[cite: 2] */
+    padding: 20px;
+}
+
+.biodata img {
+    width: 150px;
+    margin: 15px 0;
+    border: 1px solid white;
+}
+
+.pengalaman {
+    flex: 2; /* Kolom kanan lebih lebar[cite: 2] */
+    padding: 20px;
+}
+
+/* Pengaturan Tabel agar Rapi[cite: 2] */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #d1d1d1;
+}
+
+/* Footer[cite: 2] */
+.footer {
+    background-color: #808080;
+    color: black;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+}

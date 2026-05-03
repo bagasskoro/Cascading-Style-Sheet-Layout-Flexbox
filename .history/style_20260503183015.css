@@ -1,0 +1,58 @@
+/* Mengatur dasar sesuai Modul 3 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Sangat penting agar padding tidak merusak lebar */
+}
+
+/* Container utama agar web berada di tengah */
+.container {
+    width: 90%; /* Kamu bisa atur menjadi 100% jika ingin benar-benar full layar */
+    margin: 0 auto;
+}
+
+/* Banner agar gambarnya penuh memenuhi header */
+.banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Navigasi: Digeser ke kanan menggunakan flexbox */
+.navbar ul {
+    display: flex;
+    justify-content: flex-end; /* Memindahkan menu ke kanan sesuai gambar challenge */
+    background-color: #808080;
+    padding: 10px;
+    list-style: none;
+}
+
+.navbar li a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/* Membuat Layout Dua Kolom */
+.content {
+    display: flex; /* Mengaktifkan flexbox pada container */
+}
+
+.sidebar {
+    flex: 1; /* Memberikan proporsi kolom kiri */
+    background-color: #a2d2d2;
+    padding: 20px;
+}
+
+.pengalaman {
+    flex: 2; /* Kolom kanan lebih lebar sesuai gambar */
+    padding: 20px;
+    background-color: white;
+}
+
+/* Footer tetap di bawah */
+.footer {
+    background-color: #808080;
+    text-align: center;
+    padding: 10px;
+}
